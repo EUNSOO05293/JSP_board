@@ -18,7 +18,7 @@ public class GugudanServlet extends HttpServlet {
 
         var out = resp.getWriter(); //공부용이라 var 사용
 
-        // 2단부터 9단까지 출력
+        // 2단부터 9단까지 출력문
         for (int dan = 2; dan <= 9; dan++) {
             out.append("<h3>== 구구단 " + dan + "단 ==</h3>\n");
             for (int i = 1; i <= 9; i++) {
